@@ -21,7 +21,7 @@ El contador se guarda en el navegador: no se borra al cambiar de lámina ni al r
 
 ## Las 47 láminas, en 5 partes
 
-1. **Ade** (1-7): el problema que escuchamos. Portada, cultura, la lonchera vuelve llena, cómo investigamos, nadie la notó, el valor al conocerlo y el live del focus.
+1. **Ade** (1-7): el problema que escuchamos. Portada, cultura, la lonchera vuelve llena, cómo investigamos, nadie la notó, el valor al conocerlo y el focus en fotos.
 2. **Patty** (8-17): para quién y qué creamos. Público, Rodrigo, producto, sabores, marca, app, mapa del plan, FODA, cruces y estructura.
 3. **Angie** (18-25): cómo crecemos y cómo llega a la lonchera. Ansoff, BCG, el mercado y el clima, objetivos SMART por P, precio, canales, distribución y centro comercial.
 4. **Diana** (26-34): la campaña. «¿La notaste?», por qué funciona, tres actos, cuatro etapas, contador, creadores, redes, KPIs y CAC, LTV y NPS.

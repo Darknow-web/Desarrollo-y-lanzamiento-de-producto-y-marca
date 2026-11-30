@@ -166,7 +166,7 @@ out.append(sec(2, "El problema y la investigación", "Lo que escuchamos", '''
 <h3>El valor sube al conocerlo</h3>
 <p>Primero probaron y después preguntamos el precio. Solo por el sabor, pagarían <b>S/10</b> por la bolsa de 6. Al saber que no tiene octógonos y trae app, <b>S/19 a S/20</b>. Al saber que es uno por día, en su bolsita: <b>S/20 a S/24</b>. Es el mismo brownie: lo que creció fue la tranquilidad.</p>
 ''' + fig(5, "Lámina 5 de la presentación: ninguna de las 8 mamás notó la sangrecita.") + '''
-<p class="note">La presentación incluye una lámina para el video del focus («El focus, tal como pasó»), que se completa con la grabación del live.</p>'''))
+<p class="note">La presentación muestra las fotos de las mamás del focus 2 con la bolsa del prototipo («El focus, en fotos»).</p>'''))
 
 # ---------- 3 público ----------
 fun = [("Hogares en el Perú", "9.6 millones", "100%", "#4A2018"), ("Hogares en Lima Metropolitana", "3,362,157", "90%", "#7A4A35"),

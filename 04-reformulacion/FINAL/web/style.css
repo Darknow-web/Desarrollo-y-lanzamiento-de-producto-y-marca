@@ -829,3 +829,6 @@ p{font-size:28px;line-height:1.42}
 .s-qr .andi{top:60px;height:210px}
 .s-cover .copy{width:860px}
 .s-cover .slogan{font-size:78px}
+.gal{flex:1.6;display:grid;grid-template-columns:repeat(4,1fr);gap:22px;align-items:center}
+.gal img{width:100%;height:600px;object-fit:cover;border-radius:120px;box-shadow:0 30px 50px -24px rgba(46,18,12,.55)}
+.gal img:nth-child(even){margin-top:70px}.gal img:nth-child(odd){margin-bottom:70px}

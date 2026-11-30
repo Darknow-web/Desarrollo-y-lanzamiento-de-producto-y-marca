@@ -71,13 +71,13 @@ Por el sabor, diez soles la bolsa. Al saber que no tiene octógonos y trae app, 
 
 Es el mismo brownie. Lo que creció fue la tranquilidad.
 
-### Lámina 7 · El focus, tal como pasó
+### Lámina 7 · El focus, en fotos
 
-Y no lo decimos nosotros. Este es el focus, tal como pasó: veinte de septiembre, en un colegio, con ocho mamás de nivel B.
+Y no lo decimos nosotros. Ellas son algunas de las mamás del focus: veinte de septiembre, en un colegio, ocho mamás de nivel B.
 
 Primero probaron. Después preguntamos, sin decir qué llevaba. Y el precio lo pusieron ellas.
 
-> Acción: si el video del live ya está en la lámina, deja correr unos veinte segundos sin sonido mientras hablas; si todavía no está, la lámina se queda como está y se habla sobre ella.
+> Acción: señala las fotos mientras hablas; si alguna de ellas está en la feria, preséntala.
 
 **Pase:** «¿Y quién paga por esa tranquilidad? Ahora, a quién le hablamos.»
 
