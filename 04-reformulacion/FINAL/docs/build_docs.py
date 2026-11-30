@@ -136,12 +136,12 @@ def guion():
     for r in rows:
         p = int(r[0])
         nm = r[1].replace("Patricia (Patty)", "Patty").replace("Adela (Ade)", "Ade")
-        cards += f'<div class="c" style="border-top-color:{COL[p]}"><span class="n">{p}</span><b>{html.escape(nm)}</b><span>{html.escape(r[2])}</span><i>{r[4]} minutos</i></div>'
+        cards += f'<div class="c" style="border-top-color:{COL[p]}"><span class="n">{p}</span><b>{html.escape(nm)}</b><span>{html.escape(r[2])} · láminas {html.escape(r[3])}</span><i>{r[4]} minutos</i></div>'
     out.append(f'''<section class="page cover">
 <img class="logo" src="../web/img/logo-andi.png" alt="AndiBite">
 <p class="k" style="margin-top:10mm">Plan de lanzamiento · Grupo 2 · UPN Los Olivos</p>
 <h1>El guion de la presentación, <em>en cinco voces</em></h1>
-<p class="sub">Una sola historia contada por cinco personas. Cada parte es un bloque de láminas seguido, por temas completos: cada una elige su parte y nadie entra a mitad de un tema. Duración total: {total//60}:{total%60:02d} minutos.</p>
+<p class="sub">Una sola historia contada por cinco personas. Cada parte es un bloque de láminas seguido, por temas completos: cada persona tiene su parte y nadie entra a mitad de un tema. Duración total: {total//60}:{total%60:02d} minutos.</p>
 <div class="tbar">{tb}</div>
 <div class="who">{cards}</div>
 <div class="hilo"><p class="k">El hilo de la historia</p>

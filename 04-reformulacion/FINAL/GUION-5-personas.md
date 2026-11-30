@@ -2,16 +2,16 @@
 
 ## Reparto
 
-| Parte | Láminas | Tema | Láminas | Tiempo |
+| Parte | Quién | Tema | Láminas | Tiempo |
 |---|---|---|---|---|
-| 1 | Láminas 1 a 7 | Quiénes somos y el problema que escuchamos | 1 a 7 | 3:12 |
-| 2 | Láminas 8 a 13 | Para quién y qué creamos | 8 a 13 | 2:35 |
-| 3 | Láminas 14 a 21 | El plan de negocio | 14 a 21 | 5:12 |
-| 4 | Láminas 22 a 34 | Cómo llega, la campaña y cómo se mide | 22 a 34 | 6:22 |
-| 5 | Láminas 35 a 47 | Los números y lo que viene | 35 a 47 | 5:48 |
-| | | | **Total** | **23:09 · 3,007 palabras** |
+| 1 | Ade | El problema que escuchamos | 1 a 7 | 3:12 |
+| 2 | Patty | Para quién y qué creamos | 8 a 17 | 5:02 |
+| 3 | Angie | Cómo crecemos y cómo llega a la lonchera | 18 a 25 | 5:45 |
+| 4 | Diana | La campaña | 26 a 34 | 3:23 |
+| 5 | Carlos | Los números y la invitación | 35 a 47 | 5:48 |
+| | | | **Total** | **23:10 · 3,011 palabras** |
 
-## Parte 1 · Láminas 1 a 7 · Quiénes somos y el problema que escuchamos
+## Parte 1 · Ade · El problema que escuchamos
 
 Tiempo: 3:12 · Palabras: 415
 
@@ -81,9 +81,9 @@ Primero probaron. Después preguntamos, sin decir qué llevaba. Y el precio lo p
 
 **Pase:** «¿Y quién paga por esa tranquilidad? Ahora, a quién le hablamos.»
 
-## Parte 2 · Láminas 8 a 13 · Para quién y qué creamos
+## Parte 2 · Patty · Para quién y qué creamos
 
-Tiempo: 2:35 · Palabras: 335
+Tiempo: 5:02 · Palabras: 654
 
 ### Lámina 8 · Público
 
@@ -129,15 +129,9 @@ Papá o mamá arma las loncheras de la semana en un minuto, ve lo que su hijo ll
 
 > Acción: escanea el QR de la bolsa con el celular y muestra «Loncheras de la semana».
 
-**Pase:** «Ya tenemos el brownie y a Rodrigo. Ahora, cómo lo volvemos una empresa: el plan.»
-
-## Parte 3 · Láminas 14 a 21 · El plan de negocio
-
-Tiempo: 5:12 · Palabras: 675
-
 ### Lámina 14 · Nuestro plan, de lo estratégico a lo operativo
 
-Gracias. Lo que sigue es nuestro plan de negocio, en tres pisos.
+Ya tenemos el brownie y a Rodrigo. Ahora, cómo lo volvemos una empresa: nuestro plan de negocio, en tres pisos.
 
 Primero, lo estratégico: hacia dónde vamos. Después, lo táctico: cómo competimos. Y al final, lo operativo: cuánto vendemos y cuánto deja.
 
@@ -165,9 +159,15 @@ Competimos con enfoque y diferenciación, como plantea Porter: un público preci
 
 El equipo es chico y formal: el directorio de socios, un gerente general y comercial a tiempo completo, una coordinadora de ventas y operaciones, contador y community manager externos, y promotores por día. La planta del INDDA-UNALM hornea, pesa y sella por nosotros.
 
+**Pase:** «Ya saben quiénes somos y cómo nos organizamos. Ahora, cómo crecemos y cómo llegamos a la lonchera.»
+
+## Parte 3 · Angie · Cómo crecemos y cómo llega a la lonchera
+
+Tiempo: 5:45 · Palabras: 748
+
 ### Lámina 18 · Matriz de Ansoff
 
-Nuestra clave de crecimiento es la matriz de Ansoff. Primero, penetración: el mismo brownie en más colegios, de ocho a cuarenta y dos.
+Gracias. Nuestra clave de crecimiento es la matriz de Ansoff. Primero, penetración: el mismo brownie en más colegios, de ocho a cuarenta y dos.
 
 Desde 2029, desarrollo de mercado: un módulo fijo en el mall y colegios de Lima Este y Sur. Desarrollo de producto: Chispa en 2028 y lúcuma en 2029. Y la diversificación, que es lo más arriesgado, al final: una barra para los chicos de secundaria.
 
@@ -193,15 +193,9 @@ Cada P tiene un objetivo concreto, con número y fecha. En producto: lanzar Andi
 
 En promoción: doscientas cincuenta familias que compran cada semana a diciembre, con quince mil cuarenta soles. Y en procesos: el cien por ciento de los pedidos entregados cada lunes.
 
-**Pase:** «Ahora abrimos tres de esas P: precio, plaza y promoción. Empezamos por lo que Rodrigo mira primero.»
-
-## Parte 4 · Láminas 22 a 34 · Cómo llega, la campaña y cómo se mide
-
-Tiempo: 6:22 · Palabras: 827
-
 ### Lámina 22 · Precio
 
-Gracias. Rodrigo mira primero el precio por brownie.
+Ahora abrimos tres de esas P, empezando por lo que Rodrigo mira primero: el precio por brownie.
 
 La bolsa de seis está a veintidós soles: tres sesenta y siete cada uno. Suelto, cinco soles, para que la bolsa siempre convenga.
 
@@ -239,9 +233,15 @@ Y el fijo, desde 2029, solo cuando la cuenta da: cuesta unos ocho mil ochociento
 
 ¿Por qué no vendemos sobre todo en el mall? Porque un módulo necesita unos ciento cuarenta compradores al día para no perder, y lo realista son unos setenta. Por eso entra cuando se arma la lonchera.
 
+**Pase:** «Y para que la gente llegue a probar, hace falta una campaña.»
+
+## Parte 4 · Diana · La campaña
+
+Tiempo: 3:23 · Palabras: 439
+
 ### Lámina 26 · Portadilla de campaña
 
-Y para que la gente llegue a probar, hace falta una campaña. La nuestra es una sola pregunta: lleva sangrecita, ¿la notaste?
+Gracias. Nuestra campaña es una sola pregunta: lleva sangrecita, ¿la notaste?
 
 No la escondemos. Simplemente no se nota.
 
@@ -301,9 +301,9 @@ O sea, cada sol vuelve casi diez veces; en el peor caso, tres. Y el NPS, cuánto
 
 La regla: abrimos más colegios solo si esa relación es de tres o más, con seis meses de datos reales.
 
-**Pase:** «Ya vieron cómo llega y cómo se mide. Ahora, los números: cuánto vendemos, cuándo ganamos y cuánto necesitamos.»
+**Pase:** «Ya vieron la campaña y cómo se mide. Ahora, los números: cuánto vendemos, cuándo ganamos y cuánto necesitamos.»
 
-## Parte 5 · Láminas 35 a 47 · Los números y lo que viene
+## Parte 5 · Carlos · Los números y la invitación
 
 Tiempo: 5:48 · Palabras: 755
 
@@ -403,8 +403,8 @@ Si alguien todavía no lo probó, pase al stand. Y escaneen el QR de la pantalla
 
 ## Si sobra o falta tiempo
 
-- **Parte 1 (láminas 1 a 7):** si va tarde, quita «Lourdes esconde el hígado en la sopa. Y Vanessa lo resumió así.» y, en la lámina 2, la frase de los valores; si sobra, añade en la lámina 4: «Quince votos para el mini brownie, frente a diez de las trufas.»
-- **Parte 2 (láminas 8 a 13):** si va tarde, deja la lámina 11 con su primera frase y quita «Trabaja él, trabaja su esposa»
-- **Parte 3 (láminas 14 a 21):** si va tarde, deja la lámina 19 (BCG) con su primera frase y quita en la 21 la frase de promoción y procesos; nunca quita Ansoff ni El Niño, que pidió la profesora
-- **Parte 4 (láminas 22 a 34):** si va tarde, quita la frase de las kermeses y el stand, deja la lámina 28 solo en pantalla y quita «En enero viene la intriga… contamos qué lleva.»; nunca quita la del mall ni el CAC, LTV y NPS
-- **Parte 5 (láminas 35 a 47):** si va tarde, quita la frase del WhatsApp en la 35, «El primer año pierde…» en la 38 y la frase del sabor lúcuma en la 44; nunca quita el punto de equilibrio, el ROI, los trámites, [N], [M] ni la invitación al QR.
+- **Parte 1 · Ade (láminas 1 a 7):** si va tarde, quita «Lourdes esconde el hígado en la sopa. Y Vanessa lo resumió así.» y, en la lámina 2, la frase de los valores; si sobra, añade en la lámina 4: «Quince votos para el mini brownie, frente a diez de las trufas.»
+- **Parte 2 · Patty (láminas 8 a 17):** si va tarde, deja la lámina 11 con su primera frase, quita «Trabaja él, trabaja su esposa» y, en la 17, la lista de puestos; nunca quita el FODA ni sus cruces
+- **Parte 3 · Angie (láminas 18 a 25):** si va tarde, deja la lámina 19 (BCG) con su primera frase y quita la frase de las kermeses y el stand en la 23; nunca quita Ansoff, El Niño ni la explicación del mall
+- **Parte 4 · Diana (láminas 26 a 34):** si va tarde, deja la lámina 28 solo en pantalla y quita «En enero viene la intriga… contamos qué lleva.»; nunca quita los KPIs ni el CAC, LTV y NPS
+- **Parte 5 · Carlos (láminas 35 a 47):** si va tarde, quita la frase del WhatsApp en la 35, «El primer año pierde…» en la 38 y la frase de lo que no haremos en la 44; nunca quita el punto de equilibrio, el ROI, los trámites, [N], [M] ni la invitación al QR.

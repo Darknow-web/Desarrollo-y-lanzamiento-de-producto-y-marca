@@ -72,7 +72,7 @@ Este archivo resume el proyecto tal como está terminado. Sirve para que cualqui
 | Archivo | Qué es |
 |---|---|
 | `FINAL/AndiBite - Plan de lanzamiento.pdf` | La presentación de 47 láminas (versión estática). La animada está en `FINAL/web` y en https://andibite-feria.cingacordova.workers.dev |
-| `FINAL/AndiBite - Guion de la feria (5 personas).pdf` y `FINAL/GUION-5-personas.md` | El guion en 5 partes por tema, sin nombres: 1-7, 8-13, 14-21, 22-34 y 35-47. Unos 21 minutos. |
+| `FINAL/AndiBite - Guion de la feria (5 personas).pdf` y `FINAL/GUION-5-personas.md` | El guion en 5 partes por tema: Ade (1-7, el problema), Patty (8-17, para quién y qué creamos), Angie (18-25, cómo crecemos y cómo llega a la lonchera), Diana (26-34, la campaña) y Carlos (35-47, los números y la invitación). Unos 23 minutos. |
 | `FINAL/AndiBite - Stand y tareas para la feria.pdf` y `FINAL/STAND-y-TAREAS.md` | La idea del stand, el recorrido de la degustación, qué lleva cada uno, tareas hasta el lunes y reglas. |
 | `FINAL/AndiBite - Modelo financiero.xlsx` | El modelo con fórmulas: 5 años, mes a mes, punto de equilibrio y supuestos. |
 | `FINAL/AndiBite - El proyecto explicado.pdf` | Documento para la profesora: todo el proyecto de principio a fin. |
